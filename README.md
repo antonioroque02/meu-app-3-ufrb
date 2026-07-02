@@ -1,64 +1,65 @@
-# Blog ComputaÃ§Ã£o de Antonio Roque
+# Blog Computação de Antonio Roque
 
-Projeto final de disciplina: um gerenciador de conteÃºdo em React com navegaÃ§Ã£o, busca, integraÃ§Ã£o de APIs em portuguÃªs e tema claro/escuro.
+![Capa do projeto](public/cover.svg)
 
-## Funcionalidades principais
+Este projeto é um blog em React voltado para conteúdos de computação, tecnologia e notícias em português, com navegação dinâmica, busca, páginas de categoria, tema claro/escuro e uma experiência responsiva.
 
-- PÃ¡gina inicial com listagem de artigos em portuguÃªs
-- PÃ¡gina individual de post com comentÃ¡rios locais via localStorage
-- PÃ¡gina de categoria que filtra resultados automaticamente
-- PÃ¡gina sobre com descriÃ§Ã£o do blog e contexto da computaÃ§Ã£o no Brasil
-- PÃ¡gina 404 para rotas inexistentes
-- Busca por palavra-chave em conteÃºdos em portuguÃªs
-- IntegraÃ§Ã£o com fontes brasileiras:
-  - RSS de portais: G1, AgÃªncia Brasil, Tecnoblog
-  - Dados pÃºblicos do governo via dados.gov.br
-- Modo claro/escuro com tema persistente
-- EstilizaÃ§Ã£o responsiva e componentes reutilizÃ¡veis
+## ? Funcionalidades
 
-## PÃ¡ginas do projeto
+- Página inicial com listagem de artigos
+- Página individual de cada post
+- Busca por palavras-chave
+- Filtro por categoria
+- Página sobre o projeto e o contexto da computação no Brasil
+- Tema claro/escuro com persistência
+- Layout responsivo e componentes reutilizáveis
+- Integração com fontes brasileiras e dados públicos
 
-- / â€” InÃ­cio / listagem de artigos
-- /post/:id â€” Post individual
-- /category/:name â€” Categoria filtrada
-- /about â€” Sobre
-- * â€” 404
+## ?? Rotas principais
 
-## Como usar localmente
+- `/` — Página inicial
+- `/post/:id` — Post individual
+- `/category/:name` — Página de categoria
+- `/about` — Sobre o projeto
+- `*` — Página 404
 
-`ash
+## ??? Tecnologias
+
+- React
+- React Router DOM
+- Vite
+- CSS moderno
+- GitHub Pages
+
+## ?? Como executar localmente
+
+```bash
 npm install
 npm run dev
-`
+```
 
-Abra o navegador em:
+Acesse em: http://localhost:5173/
 
-`ash
-http://localhost:5173/
-`
+## ?? Publicação online
 
-## PublicaÃ§Ã£o no GitHub Pages
+O projeto já está configurado para publicação no GitHub Pages:
 
-Este projeto foi configurado para GitHub Pages com base em:
-
-`	ext
 https://antonioroque02.github.io/Meu-app-3-Atividade-UFRB/
-`
 
-Para publicar:
+Para publicar novamente:
 
-`ash
+```bash
 npm run deploy
-`
+```
 
-## Estrutura de pastas importantes
+## ?? Estrutura principal
 
-- src/components/ â€” componentes React reutilizÃ¡veis
-- src/contexts/ThemeContext.jsx â€” contexto de tema claro/escuro
-- src/App.jsx â€” roteamento principal
-- src/index.css â€” estilos globais
-- ite.config.js â€” configuraÃ§Ã£o de base para GitHub Pages
+- `src/components/` — componentes reutilizáveis
+- `src/contexts/ThemeContext.jsx` — gerenciamento do tema
+- `src/App.jsx` — roteamento principal
+- `src/index.css` — estilos globais
+- `vite.config.js` — configuração do build para GitHub Pages
 
-## Sobre o autor
+## ?? Autor
 
-Blog ComputaÃ§Ã£o de Antonio Roque â€” trabalho para disciplina de Desenvolvimento de Software I.
+Desenvolvido por Antonio Roque para a disciplina de Desenvolvimento de Software I da UFRB.
