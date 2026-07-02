@@ -1,5 +1,5 @@
 import './App.css'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { ThemeProvider } from './contexts/ThemeContext'
 import Header from './components/Header'
 import Footer from './components/Footer'
@@ -12,7 +12,7 @@ import NotFound from './components/NotFound'
 function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <HashRouter basename={import.meta.env.BASE_URL}>
         <div className="app-root">
           <Header />
           <main>
