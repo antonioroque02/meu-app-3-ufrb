@@ -12,7 +12,7 @@ import NotFound from './components/NotFound'
 function App() {
   return (
     <ThemeProvider>
-      <HashRouter basename={import.meta.env.BASE_URL}>
+      <HashRouter>
         <div className="app-root">
           <Header />
           <main>
